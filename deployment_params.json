@@ -1,0 +1,34 @@
+{
+  "github_url": "https://github.com/Traia-IO/coingecko-mcp-server",
+  "mcp_server": {
+    "name": "coingecko-mcp",
+    "description": "Test deployment of coingecko cryptocurrency data api",
+    "server_type": "streamable-http",
+    "requires_api_key": true,
+    "api_key_header": "Authorization",
+    "api_keys": [
+      "COINGECKO_API_KEY"
+    ],
+    "capabilities": [
+      "get_simple_price",
+      "get_supported_vs_currencies",
+      "search_coins",
+      "get_coins_markets",
+      "get_coin_details",
+      "get_coin_market_chart",
+      "get_trending_coins"
+    ],
+    "payment_protocol": "402",
+    "dual_mode": true,
+    "dual_mode_description": "Supports both authenticated (free with API key) and payment (402 protocol) modes"
+  },
+  "deployment_method": "cloud_run",
+  "gcp_project_id": "traia-mcp-servers",
+  "gcp_region": "us-central1",
+  "tags": [
+    "coingecko",
+    "api",
+    "mcp"
+  ],
+  "ref": "main"
+}
